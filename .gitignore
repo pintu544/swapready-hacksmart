@@ -1,0 +1,16 @@
+.vercel
+
+node_modules/
+.next/
+.vercel/
+.npm-cache/
+.env
+.env.*
+!.env.example
+*.log
+STATUS-*.md
+*BRIEF*.md
+PRODUCT.md
+AGENTS.md
+spec/
+*.tmp
