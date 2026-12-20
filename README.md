@@ -1,5 +1,7 @@
 # SwapReady
 
+**Live demo:** https://swapready-hacksmart.vercel.app
+
 SwapReady is a synthetic station operations simulator for battery swapping networks. It forecasts near-term charged-pack availability, highlights stockout risk, recommends pack transfers, and demonstrates a driver reserve or redirect flow.
 
 ## Run locally
